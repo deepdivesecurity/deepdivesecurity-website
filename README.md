@@ -17,7 +17,9 @@
 </div>
 
 <!-- BADGES -->
-[![CI](https://github.com/deepdivesecurity/repo-template/actions/workflows/ci.yml/badge.svg)](https://github.com/deepdivesecurity/{REPO}/actions/workflows/ci.yml)
+[![Production](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/main?nameFilter=Cloudflare%20Pages&label=Production&style=flat-square)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/main)
+[![Staging](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/develop?nameFilter=Cloudflare%20Pages&label=Staging&style=flat-square)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/develop)
+
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
