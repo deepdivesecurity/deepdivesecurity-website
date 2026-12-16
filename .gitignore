@@ -286,5 +286,4 @@ pnpm-debug.log*
 .wrangler/
 worker-configuration.d.ts
 
-.cloudflare
 .vscode
