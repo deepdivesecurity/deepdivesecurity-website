@@ -288,4 +288,5 @@ worker-configuration.d.ts
 
 .vscode
 
+# CloudFlare
 .cloudflare
