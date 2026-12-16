@@ -17,8 +17,6 @@
 </div>
 
 <!-- BADGES -->
-[![Production](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/main?nameFilter=Cloudflare%20Pages&label=Production&style=flat-square)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/main)
-[![Staging](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/develop?nameFilter=Cloudflare%20Pages&label=Staging&style=flat-square)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/develop)
 
 
 <!-- ABOUT THE PROJECT -->
@@ -32,7 +30,10 @@ deepdivesecurity-website hosts the deepdivesecurity.ca website content.
 ## Getting Started
 
 ### Prerequisites
-- N/A
+- Node
+- Pre-commit
+- Astro
+- CloudFlare CF CLI
 
 ### Installation
 1. Clone the repo
@@ -61,8 +62,12 @@ deepdivesecurity-website hosts the deepdivesecurity.ca website content.
 │   ├── components/
 │   ├── content/
 │   ├── layouts/
-│   └── pages/
+│   ├── pages/
+│   ├── styles/
+│   ├── consts.ts
+│   └── content.config.ts
 ├── astro.config.mjs
+├── cloudflare.config.ts
 ├── README.md
 ├── package.json
 └── tsconfig.json
