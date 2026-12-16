@@ -3,12 +3,12 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <img src="./assets/images/logo.png" alt="Repo Template Logo" width="160" height="160">
+  <img src="./assets/images/logo.jpeg" alt="Repo Template Logo" width="160" height="160">
 
-  <h3 align="center">Repo Template</h3>
+  <h3 align="center">DeepDiveSecurity</h3>
 
   <p align="center">
-    Template for new GitHub repos
+    DeepDiveSecurity.ca Blog
     <br />
     <a href="https://github.com/deepdivesecurity/deepdivesecurity-website/issues/new?labels=bug&template=01-bug-report.yml">Report Bug</a>
     &middot;
