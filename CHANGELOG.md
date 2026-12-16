@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.4.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.3.0...v0.4.0) (2026-12-16)
+
+
+### Features
+
+* Additional pre-commit hooks including ESLint and Prettier ([7eed3ca](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/7eed3ca99d4065af0ee607de04f6c569f9d9c178))
+* Additional pre-commit hooks including ESLint and Prettier ([301131c](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/301131c74e3b8340bd91f6806190926203aaaa83))
+
+
+### Bug Fixes
+
+* Fixing dependabot error and adding npm as package ([c957dc4](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/c957dc48defd14ed307c846dd37a29a49138705a))
+
 ## [0.3.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.2.0...v0.3.0) (2026-12-16)
 
 
