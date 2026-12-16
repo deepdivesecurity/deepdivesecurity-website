@@ -52,6 +52,37 @@ deepdivesecurity-website hosts the deepdivesecurity.ca website content.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+## Project Structure
+
+```text
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── content/
+│   ├── layouts/
+│   └── pages/
+├── astro.config.mjs
+├── README.md
+├── package.json
+└── tsconfig.json
+```
+
+## Commands
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npx cf dev`              | Starts local dev server at `localhost:4321`      |
+| `npx cf build`            | CloudFlare build command for worker              |
+| `npx cf deploy --prebuilt`| CloudFlare deploy command for worker             |
+
 ## Roadmap
 
 See the [open issues](https://github.com/deepdivesecurity/deepdivesecurity-website/issues) for a complete list of proposed features and known issues.
