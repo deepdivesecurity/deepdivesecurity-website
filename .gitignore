@@ -287,3 +287,5 @@ pnpm-debug.log*
 worker-configuration.d.ts
 
 .vscode
+
+.cloudflare
