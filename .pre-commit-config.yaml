@@ -4,5 +4,24 @@ repos:
     hooks:
       - id: check-yaml
       - id: check-toml
+      - id: check-json
       - id: end-of-file-fixer
       - id: trailing-whitespace
+      - id: detect-private-key
+  - repo: local
+    hooks:
+      - id: eslint
+        name: eslint
+        entry: npx eslint --fix
+        language: system
+        types_or: [javascript, ts, tsx]
+        files: \.(astro|js|mjs|cjs|ts|tsx)$
+        exclude: ^CHANGELOG\.md$
+
+      - id: prettier
+        name: Prettier
+        entry: npx prettier --write
+        language: system
+        types: [file]
+        files: \.(astro|js|mjs|cjs|ts|tsx|json|md|mdx|css|scss|html|yaml|yml)$
+        exclude: ^CHANGELOG\.md$

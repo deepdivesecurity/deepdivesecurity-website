@@ -7,6 +7,7 @@ If you think you have found a vulnerability in this repository, please report it
 **Please do not report security vulnerabilities through public issues, discussions, or change requests.**
 
 Instead, report it using the following method:
+
 1. **Private Vulnerability Reporting**
    - Go to the [Security Advisories](../../security/advisories) page
    - Click "Report a vulnerability"
@@ -15,6 +16,7 @@ Instead, report it using the following method:
 ### What to Include
 
 Please include the following information in your report:
+
 - Description of the vulnerability
 - Steps to reproduce the issue
 - Potential impact
@@ -22,10 +24,10 @@ Please include the following information in your report:
 
 ## Supported Versions
 
-| Version | Supported          |
-| ------- | ------------------ |
-| latest  | ✅ Yes             |
-| older   | ❌ No              |
+| Version | Supported |
+| ------- | --------- |
+| latest  | ✅ Yes    |
+| older   | ❌ No     |
 
 ## Security Features
 
@@ -40,6 +42,7 @@ This repository has the following security features enabled:
 ## Security Best Practices
 
 When contributing to this project:
+
 - Never commit secrets (API keys, passwords, tokens)
 - Keep dependencies up to date
 - Follow secure coding practices
