@@ -17,6 +17,10 @@
 </div>
 
 <!-- BADGES -->
+[![CodeQL](https://github.com/deepdivesecurity/deepdivesecurity-website/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/deepdivesecurity-website/actions/workflows/github-code-scanning/codeql)
+[![Release Please](https://github.com/deepdivesecurity/deepdivesecurity-website/actions/workflows/release-please.yml/badge.svg)](https://github.com/deepdivesecurity/deepdivesecurity-website/actions/workflows/release-please.yml)
+[![Production](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/main?nameFilter=Workers%20Builds%3A%20deepdivesecurity-website&label=Production&logo=cloudflare)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/main)
+[![Staging](https://img.shields.io/github/check-runs/deepdivesecurity/deepdivesecurity-website/develop?nameFilter=Workers%20Builds%3A%20deepdivesecurity-website&label=Staging&logo=cloudflare)](https://github.com/deepdivesecurity/deepdivesecurity-website/commits/develop)
 
 
 <!-- ABOUT THE PROJECT -->
