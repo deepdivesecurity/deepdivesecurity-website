@@ -39,6 +39,9 @@ jobs:
       - name: Check formatting
         run: npx prettier --check .
 
+      - name: Lint
+        run: npx eslint .
+
       - name: Astro and TypeScript checks
         run: npx astro check
 
