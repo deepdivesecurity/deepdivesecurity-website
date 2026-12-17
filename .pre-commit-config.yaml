@@ -14,7 +14,7 @@ repos:
         name: eslint
         entry: npx eslint --fix
         language: system
-        types_or: [javascript, ts, tsx]
+        types_or: [file]
         files: \.(astro|js|mjs|cjs|ts|tsx)$
 
       - id: prettier
