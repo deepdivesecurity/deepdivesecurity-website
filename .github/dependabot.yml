@@ -13,6 +13,11 @@ updates:
         update-types:
           - minor
           - patch
+        exclude-patterns:
+          - "astro"
+          - "@astrojs/*"
+          - "wrangler"
+          - "@cloudflare/*"
     labels:
       - dependencies
       - npm
