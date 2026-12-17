@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.5.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.4.0...v0.5.0) (2026-12-17)
+
+
+### Features
+
+* Adding github-actions to dependabot and expanding settings ([b962b14](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/b962b14071d230f4a4a5abc36afa1448c82db967))
+* Initial CI ([10e5ae0](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/10e5ae05fa6147d2dbdad8c20a162eae5dec72fb))
+* Initial CI ([a0355d4](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/a0355d4e64f9b019bfcbd7ccd98926b9235f0f3e))
+
+
+### Bug Fixes
+
+* ESLint finding ([d72aa4f](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/d72aa4f8b9693341035d6e79f5fd2074a29b186f))
+* Refactoring pre-commit to move exclused prettier files to ignore file ([2e9643e](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/2e9643eac8d7226a162e5fc86ffb74097b75f5ee))
+* Removing example site from astro config ([7f874ad](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/7f874adc989a689ca2ea42f0a784dd8a86f1ced6))
+
 ## [0.4.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.3.0...v0.4.0) (2026-12-16)
 
 
