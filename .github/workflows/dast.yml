@@ -72,3 +72,16 @@ jobs:
         with:
           sarif_file: dast-results.sarif
           category: nuclei-results
+
+      - name: Summarize Nuclei findings
+        if: always() && hashFiles('dast-results.sarif') != ''
+        run: |
+          FINDINGS=$(jq '[.runs[].results[]?] | length' dast-results.sarif)
+          echo "## Nuclei DAST Results" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "**Total findings:** $FINDINGS" >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$FINDINGS" -eq 0 ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo "No findings detected." >> "$GITHUB_STEP_SUMMARY"
+          fi
