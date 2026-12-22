@@ -23,7 +23,7 @@ jobs:
   nuclei-scan:
     name: Nuclei Scan
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
 
     if: >
       github.event_name == 'workflow_dispatch' ||
@@ -45,7 +45,6 @@ jobs:
         uses: projectdiscovery/nuclei-action@cc153d0541e1adf8a42bbe31c0a4fb2376147538 # v3.1.1
         with:
           version: v3.11.1
-          cache: true
           config: |
             target:
               - ${{ env.TARGET_URL }}
@@ -72,3 +71,16 @@ jobs:
         with:
           sarif_file: dast-results.sarif
           category: nuclei-results
+
+      - name: Summarize Nuclei findings
+        if: always() && hashFiles('dast-results.sarif') != ''
+        run: |
+          FINDINGS=$(jq '[.runs[].results[]?] | length' dast-results.sarif)
+          echo "## Nuclei DAST Results" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "**Total findings:** $FINDINGS" >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$FINDINGS" -eq 0 ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo "No findings detected." >> "$GITHUB_STEP_SUMMARY"
+          fi
