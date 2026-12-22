@@ -1,7 +1,9 @@
 name: DAST
 
 on:
-  deployment_status:
+  check_run:
+    types: [completed]
+
   workflow_dispatch:
     inputs:
       target_url:
@@ -14,7 +16,7 @@ permissions:
   security-events: write
 
 concurrency:
-  group: dast-${{ github.event.deployment.sha || github.ref }}
+  group: dast-${{ github.event.check_run.head_sha || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -26,13 +28,17 @@ jobs:
     if: >
       github.event_name == 'workflow_dispatch' ||
       (
-        github.event_name == 'deployment_status' &&
-        github.event.deployment_status.state == 'success' &&
-        contains(github.event.deployment.environment, 'Preview')
+        github.event_name == 'check_run' &&
+        github.event.action == 'completed' &&
+        github.event.check_run.status == 'completed' &&
+        github.event.check_run.conclusion == 'success' &&
+        github.event.check_run.app.id == 85455 &&
+        github.event.check_run.name == 'Workers Builds: deepdivesecurity-website' &&
+        contains(github.event.check_run.details_url, '/previews/develop/')
       )
 
     env:
-      TARGET_URL: ${{ github.event.deployment_status.target_url || inputs.target_url }}
+      TARGET_URL: ${{ inputs.target_url || secrets.DAST_TARGET_URL }}
 
     steps:
       - name: Checkout repository
@@ -51,7 +57,6 @@ jobs:
               - 'CF-Access-Client-Secret: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}'
 
             sarif-export: dast-results.sarif
-
             rate-limit: 5
             concurrency: 10
             disable-redirects: true
