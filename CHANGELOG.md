@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.5.0...v0.6.0) (2026-12-22)
+
+
+### Features
+
+* Initial DAST workflow ([ee90607](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/ee90607c6fee5d9fa95f0cfd231c85e862875ad5))
+* Initial DAST workflow ([83b8d7c](https://github.com/deepdivesecurity/deepdivesecurity-website/commit/83b8d7c71372c807dcdf4409fe4f7563b10b0032))
+
 ## [0.5.0](https://github.com/deepdivesecurity/deepdivesecurity-website/compare/v0.4.0...v0.5.0) (2026-12-17)
 
 
