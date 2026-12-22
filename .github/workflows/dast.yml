@@ -23,7 +23,7 @@ jobs:
   nuclei-scan:
     name: Nuclei Scan
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
 
     if: >
       github.event_name == 'workflow_dispatch' ||
