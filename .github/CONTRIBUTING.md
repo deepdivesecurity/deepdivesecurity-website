@@ -1,6 +1,6 @@
-# Contributing to Repo Template
+# Contributing to deepdivesecurity-website
 
-We'd love for you to contribute to our source code and to make Repo Template even better than it is
+We'd love for you to contribute to our source code and to make deepdivesecurity-website even better than it is
 today! Here are the guidelines we'd like you to follow:
 
 - [Question or Problem?](#question)
@@ -16,18 +16,18 @@ Lorem ipsum...
 ## <a name="issue"></a> Found an Issue?
 
 If you find a bug in the source code or a mistake in the documentation, you can help us by
-submitting an issue to our [GitHub Repository](https://github.com/deepdivesecurity/repo-template/).
+submitting an issue to our [GitHub Repository](https://github.com/deepdivesecurity/deepdivesecurity-website/).
 Even better you can submit a Pull Request with a fix.
 
 ## <a name="feature"></a> Want a Feature?
 
 ### Submitting an Issue
 
-- [Submit an Issue](https://github.com/deepdivesecurity/repo-template/issues)
+- [Submit an Issue](https://github.com/deepdivesecurity/deepdivesecurity-website/issues)
 
 ### Submitting a Pull Request
 
-- [Guidelines](https://github.com/deepdivesecurity/repo-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+- [Guidelines](https://github.com/deepdivesecurity/deepdivesecurity-website/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 
 If you want to contribute and need help or don't know what should you do, you can [contact me directly](https://github.com/deepdivesecurity).
 
@@ -55,5 +55,5 @@ Lorem ipsum...
 
 Whether it's a typo, some clarification, or a whole new feature - here's how to get started:
 
-1. Clone repo-template on your local machine
+1. Clone deepdivesecurity-website on your local machine
 2. Start updating!
