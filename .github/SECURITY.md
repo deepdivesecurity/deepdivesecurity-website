@@ -33,11 +33,12 @@ Please include the following information in your report:
 
 This repository has the following security features enabled:
 
-- ✅ Branch Protection
-- ✅ Private Vulnerability Reporting
-- ✅ Secret Scanning with Push Protection
-- ✅ Dependabot Security Updates
-- ✅ Code Scanning (CodeQL) including Actions workflow security
+- ✅ Branch protection
+- ✅ Private vulnerability reporting
+- ✅ Secret scanning with push protection
+- ✅ Dependabot security updates
+- ✅ Static application security testing (SAST) code scanning (CodeQL) including Actions workflow security
+- ✅ Dynamic application security testing (DAST) (Nuclei) on staging environment
 
 ## Security Best Practices
 
