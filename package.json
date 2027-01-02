@@ -26,9 +26,9 @@
     "cf": "^1.4.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^3.2.3",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
